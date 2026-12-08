@@ -1,6 +1,6 @@
 # Xingyuan Zeng
 
-Source for [zxyangyu.github.io](https://zxyangyu.github.io/), a lightweight academic homepage with research interests, publications, projects, and contact links.
+Source for [zxyangyu.github.io](https://zxyangyu.github.io/), a lightweight academic homepage with a personal profile, news, research interests, publications, projects, and contact links.
 
 The production site lives in [`docs/`](docs/). A GitHub Actions workflow publishes that directory to the `gh-pages` branch whenever it changes.
 
