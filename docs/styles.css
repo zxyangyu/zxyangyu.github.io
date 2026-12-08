@@ -165,6 +165,7 @@ h1 {
   height: auto;
   border: 1px solid var(--line);
   border-radius: 4px;
+  transform: scaleX(-1);
 }
 .intro-facts {
   display: flex;
